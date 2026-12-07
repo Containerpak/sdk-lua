@@ -4,7 +4,7 @@
   "name": "Lua SDK",
   "description": "Lua interpreter, compiler and development headers.",
   "version": "5.4.8",
-  "image": "ghcr.io/containerpak/sdk-lua@sha256:9c45ccb45429c0f1bf59fe7d8eb6b889ea9b7d260ed8e7cad2d3516b5fa0f574",
+  "image": "ghcr.io/containerpak/sdk-lua@sha256:bce76b22edd4dbf68e4beeab80d6fb7c93e7805470c4ad05ad569637e3721cdf",
   "binaries": [
     "/usr/bin/lua",
     "/usr/bin/luac",
